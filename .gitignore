@@ -1,0 +1,13 @@
+# OS / éditeur
+.DS_Store
+Thumbs.db
+*.log
+.cursor/
+.vscode/
+
+# Fichiers temporaires
+_tmp-*
+*.tmp
+
+# Screenshots / assets locaux non utilisés
+assets/c__Users_*

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administration commandes — CellR UP!</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body data-page="admin">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <h1 class="page-hero__title">Gestion des commandes</h1>
+        <p class="page-hero__sub">Espace réservé au fournisseur — mettez à jour le statut et notifiez le client par e-mail.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container admin-wrap">
+        <div class="admin-login" id="adminLogin">
+          <form class="admin-login__box" id="adminLoginForm">
+            <svg class="admin-login__ico"><use href="#ic-lock"></use></svg>
+            <h2>Accès fournisseur</h2>
+            <p>Entrez le mot de passe pour gérer les commandes.</p>
+            <label class="field"><span>Mot de passe</span><input type="password" name="password" required autocomplete="current-password" /></label>
+            <button type="submit" class="btn btn--primary btn--block">Se connecter</button>
+          </form>
+        </div>
+
+        <div class="admin-panel" id="adminPanel" hidden>
+          <div class="admin-panel__head">
+            <p class="admin-panel__info">Sélectionnez un statut puis cliquez sur « Mettre à jour » — un e-mail est envoyé automatiquement au client.</p>
+            <button type="button" class="btn btn--outline" id="adminLogout">Déconnexion</button>
+          </div>
+          <div class="admin-orders" id="adminOrders"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

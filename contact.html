@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — CellR UP!</title>
+  <meta name="description" content="Contactez l'atelier CellR UP! (Drôme 26) pour un projet de covering, vitres teintées, échappement, detailing ou une question sur nos produits." />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs"><a href="index.html">Accueil</a> <span>/</span> Contact</nav>
+        <h1 class="page-hero__title">Contactez l'atelier</h1>
+        <p class="page-hero__sub">Un projet de covering, de teintage, d'échappement ou une question sur nos produits ? Écrivez-nous, on vous répond rapidement.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <div class="contact__intro">
+          <p class="eyebrow">Parlons de votre projet</p>
+          <h2 class="section__title">Coordonnées</h2>
+          <p>CellR Automobile Custom — atelier basé dans la Drôme (26). N'hésitez pas à nous suivre et à nous écrire.</p>
+          <ul class="contact__list">
+            <li><svg class="contact__glyph"><use href="#ig-glyph"></use></svg> <a href="https://www.instagram.com/cellr.automobile/" target="_blank" rel="noopener">@cellr.automobile</a></li>
+            <li><svg class="contact__glyph"><use href="#ic-mail"></use></svg> <a href="mailto:contact@cellr-automobile.fr">contact@cellr-automobile.fr</a></li>
+            <li><svg class="contact__glyph"><use href="#ic-pin"></use></svg> Drôme (26), France</li>
+          </ul>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="contact__row">
+            <label class="field"><span>Nom</span><input type="text" name="nom" required /></label>
+            <label class="field"><span>Téléphone</span><input type="tel" name="tel" /></label>
+          </div>
+          <label class="field"><span>E-mail *</span><input type="email" name="email" required /></label>
+          <label class="field"><span>Votre projet / message</span><textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn--primary btn--block">Envoyer ma demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

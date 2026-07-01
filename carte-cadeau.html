@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carte cadeau — CellR UP!</title>
+  <meta name="description" content="Offrez une carte cadeau CellR UP! (montant au choix) valable sur tous nos produits et prestations atelier." />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="carte-cadeau">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs"><a href="index.html">Accueil</a> <span>/</span> Carte cadeau</nav>
+        <h1 class="page-hero__title">Carte cadeau</h1>
+        <p class="page-hero__sub">Le cadeau parfait pour les passionnés d'automobile, valable sur tous nos produits et prestations atelier.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container giftrow">
+        <div class="gift reveal">
+          <div class="gift__media"><img src="assets/brand/carte-cadeau.jpg" alt="Carte cadeau CellR UP!" /></div>
+          <div class="gift__content">
+            <p class="eyebrow">Idée cadeau</p>
+            <h2 class="section__title">Offrez une carte cadeau</h2>
+            <p>Valable sur tous nos produits et prestations atelier (covering, teintage, échappement, detailing). Montant au choix.</p>
+            <div class="gift__amounts" id="giftAmounts">
+              <button class="chip" data-amount="20">20 €</button>
+              <button class="chip chip--active" data-amount="50">50 €</button>
+              <button class="chip" data-amount="100">100 €</button>
+              <button class="chip" data-amount="150">150 €</button>
+            </div>
+            <button class="btn btn--primary" id="giftAdd">Ajouter la carte cadeau</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

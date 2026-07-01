@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stickers Instagram personnalisés — CellR UP!</title>
+  <meta name="description" content="Créez votre sticker Instagram personnalisé : pseudo, couleur et 10 styles d'écriture, avec aperçu en direct. Découpe vinyle haute tenue." />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bungee&family=Caveat:wght@700&family=Dancing+Script:wght@700&family=Pacifico&family=Permanent+Marker&family=Righteous&family=Satisfy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="stickers">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs"><a href="index.html">Accueil</a> <span>/</span> Stickers</nav>
+        <h1 class="page-hero__title">Votre sticker Instagram</h1>
+        <p class="page-hero__sub">Affichez votre pseudo Instagram sur votre voiture. Personnalisez le texte, la couleur et le style d'écriture, on s'occupe du reste.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sticker-builder">
+          <div class="sticker-preview">
+            <span class="sticker-preview__label">Aperçu en direct</span>
+            <div class="sticker-stage" id="stickerStage">
+              <svg class="sticker-stage__ig" id="stickerIcon"><use href="#ig-glyph"></use></svg>
+              <span class="sticker-stage__text" id="stickerText">Votre_Nom</span>
+            </div>
+          </div>
+          <div class="sticker-form">
+            <label class="field">
+              <span>Votre pseudo Instagram</span>
+              <div class="field__at"><span>@</span><input type="text" id="stickerInput" maxlength="22" value="cellr.automobile" placeholder="votre_pseudo" /></div>
+            </label>
+            <div class="field"><span>Couleur du sticker</span><div class="swatches" id="swatches"></div></div>
+            <div class="field"><span>Style d'écriture</span><div class="font-styles" id="fontStyles"></div></div>
+            <label class="field">
+              <span>Taille</span>
+              <select id="stickerSize">
+                <option value="S">Petit — 10 cm</option>
+                <option value="M" selected>Moyen — 15 cm</option>
+                <option value="L">Grand — 20 cm</option>
+              </select>
+            </label>
+            <div class="sticker-buy">
+              <div class="sticker-buy__price"><span id="stickerPrice">4,90 €</span><small>livré chez vous</small></div>
+              <button class="btn btn--primary" id="stickerAdd">Ajouter au panier</button>
+            </div>
+            <p class="sticker-note">Idéal sur pare-brise, lunette arrière ou carrosserie. Découpe vinyle haute tenue, résistant aux intempéries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commande confirmée — CellR UP!</title>
+  <meta name="description" content="Votre commande CellR UP! a bien été enregistrée." />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="commande-confirmee">
+  <div id="site-header"></div>
+
+  <main class="order-done">
+    <section class="order-done__hero">
+      <div class="container order-done__inner">
+        <div class="order-done__badge"><svg><use href="#ic-shield"></use></svg></div>
+        <p class="eyebrow eyebrow--center">Paiement accepté</p>
+        <h1 class="order-done__title">Commande bien passée !</h1>
+        <p class="order-done__lead">Merci pour votre confiance. Votre commande <strong id="confirmOrder">#000000</strong> a été enregistrée.</p>
+        <p class="order-done__email" id="confirmEmail"></p>
+        <p class="order-done__warn" id="confirmEmailWarn" hidden></p>
+        <div class="order-done__recap" id="confirmRecap"></div>
+        <div class="order-done__actions">
+          <a href="index.html" class="btn btn--primary">Retour à l'accueil</a>
+          <a href="boutique.html" class="btn btn--outline">Continuer mes achats</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

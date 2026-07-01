@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paiement — CellR UP!</title>
+  <meta name="description" content="Finalisez votre commande CellR UP! : coordonnées, livraison et paiement sécurisé." />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- EmailJS (envoi d'e-mail côté navigateur). Sans configuration, le site reste en mode démo. -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body data-page="commande">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs"><a href="index.html">Accueil</a> <span>/</span> Paiement</nav>
+        <h1 class="page-hero__title">Finaliser la commande</h1>
+        <p class="page-hero__sub">Renseignez vos coordonnées et procédez au paiement. Un e-mail de confirmation vous sera envoyé.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Panier vide -->
+        <div class="checkout-empty" id="checkoutEmpty" hidden>
+          <svg class="checkout-empty__ico"><use href="#ic-spray"></use></svg>
+          <h2>Votre panier est vide</h2>
+          <p>Ajoutez des produits avant de passer commande.</p>
+          <a href="boutique.html" class="btn btn--primary">Découvrir la boutique</a>
+        </div>
+
+        <!-- Tunnel de paiement -->
+        <div class="checkout__grid" id="checkoutGrid" hidden>
+          <div class="checkout__main">
+            <form id="checkoutForm" novalidate>
+              <div class="checkout-card">
+                <h2 class="checkout-card__title"><span class="checkout-step">1</span> Vos coordonnées</h2>
+                <div class="checkout-row">
+                  <label class="field"><span>Prénom *</span><input type="text" name="firstname" autocomplete="given-name" required /></label>
+                  <label class="field"><span>Nom *</span><input type="text" name="lastname" autocomplete="family-name" required /></label>
+                </div>
+                <div class="checkout-row">
+                  <label class="field"><span>E-mail *</span><input type="email" name="email" autocomplete="email" required /></label>
+                  <label class="field"><span>Téléphone</span><input type="tel" name="phone" autocomplete="tel" /></label>
+                </div>
+              </div>
+
+              <div class="checkout-card">
+                <h2 class="checkout-card__title"><span class="checkout-step">2</span> Adresse de livraison</h2>
+                <label class="field"><span>Adresse *</span><input type="text" name="address" autocomplete="street-address" required /></label>
+                <div class="checkout-row">
+                  <label class="field"><span>Code postal *</span><input type="text" name="zip" inputmode="numeric" autocomplete="postal-code" required /></label>
+                  <label class="field"><span>Ville *</span><input type="text" name="city" autocomplete="address-level2" required /></label>
+                </div>
+              </div>
+
+              <div class="checkout-card">
+                <h2 class="checkout-card__title"><span class="checkout-step">3</span> Paiement <svg class="checkout-lock"><use href="#ic-lock"></use></svg></h2>
+                <div class="checkout-demo">Mode démonstration — n'entrez pas de vraie carte. Utilisez par ex. <strong>4242 4242 4242 4242</strong>, une date future et un CVC au hasard.</div>
+                <label class="field"><span>Nom sur la carte *</span><input type="text" name="cardname" autocomplete="cc-name" required /></label>
+                <label class="field"><span>Numéro de carte *</span><input type="text" id="cardNumber" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" maxlength="19" required /></label>
+                <div class="checkout-row">
+                  <label class="field"><span>Expiration *</span><input type="text" id="cardExp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5" required /></label>
+                  <label class="field"><span>CVC *</span><input type="text" id="cardCvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4" required /></label>
+                </div>
+                <p class="checkout-error" id="checkoutError" hidden></p>
+                <button type="submit" class="btn btn--primary btn--block checkout-pay" id="checkoutPay">Payer</button>
+                <p class="checkout-secure"><svg class="checkout-secure__ico"><use href="#ic-shield"></use></svg> Paiement 100% sécurisé · Vos données ne sont pas conservées</p>
+              </div>
+            </form>
+          </div>
+
+          <aside class="checkout__summary">
+            <div class="checkout-summary-card">
+              <h2>Votre commande</h2>
+              <div class="checkout-items" id="checkoutItems"></div>
+              <div class="checkout-totals">
+                <div class="checkout-totals__row"><span>Sous-total</span><span id="sumSubtotal">0,00 €</span></div>
+                <div class="checkout-totals__row"><span>Livraison</span><span id="sumShipping">—</span></div>
+                <div class="checkout-totals__row checkout-totals__row--grand"><span>Total</span><strong id="sumTotal">0,00 €</strong></div>
+              </div>
+              <p class="checkout-summary-note"><svg class="checkout-secure__ico"><use href="#ic-truck"></use></svg> Livraison offerte dès 49 € d'achat</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
