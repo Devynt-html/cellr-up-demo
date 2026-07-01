@@ -52,7 +52,7 @@ const IG_IMAGES = [
 const CHECKOUT = {
   merchantName: "CellR UP!",
   merchantEmail: "contact.devynt@gmail.com", // e-mail qui reçoit les commandes (commerçant)
-  siteUrl: "", // URL publique du site une fois en ligne (ex. https://cellrup.fr) — laisse vide pour utiliser l'URL actuelle
+  siteUrl: "https://devynt-html.github.io/cellr-up-demo", // URL publique GitHub Pages
   freeShippingFrom: 49, // livraison offerte à partir de ce montant (€)
   shippingFee: 4.9,
   // ---- EmailJS : passez "enabled" à true et remplissez les 3 clés (voir README) ----
