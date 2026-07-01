@@ -78,3 +78,26 @@ cellr-auto-app/
 - Fiches produits détaillées + pages dédiées.
 - Galerie « avant/après » de l'atelier custom (photos Instagram @cellr.automobile).
 - Blog / conseils detailing pour le SEO.
+
+## Déploiement sur GitHub Pages (démo en ligne)
+
+1. Crée un dépôt sur [github.com/new](https://github.com/new) (ex. `cellr-up-demo`, public).
+2. Dans le terminal, à la racine du projet :
+
+```powershell
+git branch -M main
+git remote add origin https://github.com/TON-USERNAME/cellr-up-demo.git
+git push -u origin main
+```
+
+3. Sur GitHub : **Settings → Pages → Source** : branche `main`, dossier `/ (root)`.
+4. Après 1–2 min, la démo est en ligne à : `https://TON-USERNAME.github.io/cellr-up-demo/`
+
+**Lien à envoyer au client :** `https://TON-USERNAME.github.io/cellr-up-demo/index.html`
+
+### Admin fournisseur (démo)
+- URL : `.../admin-commandes.html`
+- Mot de passe : `cellr26` (modifiable dans `assets/app.js` → `ADMIN.password`)
+
+### E-mails (EmailJS)
+Les clés EmailJS sont dans `assets/app.js`. Pour les e-mails avec images en production, renseigne aussi `siteUrl` avec l’URL GitHub Pages.
